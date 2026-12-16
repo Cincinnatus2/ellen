@@ -68,15 +68,39 @@ a:focus-visible {
 }
 
 .site-header {
+  padding-block: 0.25rem;
+  gap: clamp(0.5rem, 2vw, 1rem);
   border-bottom: none;
   background: var(--hero-accent);
 }
 
 .main-nav {
   display: flex;
+  flex: 1;
   justify-content: flex-end;
   gap: clamp(1.25rem, 4vw, 3.5rem);
-  width: 100%;
+  min-width: 0;
+}
+
+.nav-urn-frame {
+  position: relative;
+  display: block;
+  width: clamp(3.25rem, 5vw, 4rem);
+  height: clamp(3.25rem, 5vw, 4rem);
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+.nav-urn {
+  position: absolute;
+  top: -13.5%;
+  left: 50%;
+  display: block;
+  width: 112.5%;
+  height: 112.5%;
+  max-width: none;
+  object-fit: contain;
+  transform: translateX(-50%);
 }
 
 .wordmark {
@@ -1308,6 +1332,10 @@ h2 {
     padding-inline: 1.5rem;
   }
 
+  .main-nav {
+    gap: clamp(0.75rem, 2vw, 1.25rem);
+  }
+
   .hero {
     min-height: 0;
     grid-template-columns: 1fr 0.72fr;
@@ -1354,7 +1382,7 @@ h2 {
   }
 
   .site-header {
-    padding-block: 1rem;
+    padding-block: 0.25rem;
   }
 
   .wordmark {
