@@ -176,7 +176,7 @@ nav a,
 .hero .eyebrow {
   color: var(--ink);
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
   gap: 0.6rem;
   margin: 0 0 1.15rem;
@@ -250,6 +250,7 @@ main h1 em {
   color: var(--ink);
   font-size: 0.7rem;
   letter-spacing: 0.08em;
+  text-align: center;
 }
 
 .hero-note {
