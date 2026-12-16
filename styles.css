@@ -629,7 +629,7 @@ h2 {
 
 .pubs-hero h1 {
   color: var(--ink);
-  font-size: clamp(2.5rem, 7vw, 4rem);
+  font-size: clamp(1.75rem, 4vw, 3rem);
   margin-bottom: 1.5rem;
 }
 
@@ -639,7 +639,7 @@ h2 {
   margin-bottom: 0.8rem;
   text-transform: none;
   letter-spacing: 0.05em;
-  font-size: 0.75rem;
+  font-size: 1.1rem;
 }
 
 .pubs-hero-copy {
@@ -660,14 +660,14 @@ h2 {
   gap: 0.4rem;
   color: var(--ink);
   font-family: var(--serif);
-  font-size: 0.95rem;
+  font-size: 1.1rem;
   line-height: 1.5;
 }
 
 .pub-title {
   flex-basis: 100%;
   color: var(--ink);
-  font-style: italic;
+  font-style: normal;
 }
 
 .pub-venue {
@@ -686,7 +686,7 @@ h2 {
 
 .pub-type {
   color: var(--ink);
-  font-size: 0.85rem;
+  font-size: 0.95rem;
   font-style: normal;
 }
 
@@ -695,6 +695,12 @@ h2 {
   flex-direction: column;
   gap: 2.5rem;
   position: relative;
+}
+
+.pubs-images figcaption {
+  max-width: 85%;
+  margin-inline: auto;
+  text-align: center;
 }
 
 .sophies-photo {
