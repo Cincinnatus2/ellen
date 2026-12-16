@@ -12,6 +12,7 @@
   --hero-accent: #2d5986;
   --hero-text: #bbccdd;
   --hero-super: #f7e6ff;
+  --main-background: #dce8f2;
 }
 
 * {
@@ -30,6 +31,10 @@ body {
   font-size: 1rem;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
+}
+
+main {
+  background: var(--main-background);
 }
 
 a {
@@ -64,7 +69,7 @@ a:focus-visible {
 
 .site-header {
   border-bottom: none;
-  background: transparent;
+  background: var(--hero-accent);
 }
 
 .main-nav {
@@ -78,6 +83,7 @@ a:focus-visible {
   font-family: var(--serif);
   font-size: 1.25rem;
   font-weight: 700;
+  color: var(--hero-super);
   text-decoration: none;
 }
 
@@ -98,15 +104,19 @@ nav a,
   text-decoration: none;
 }
 
-nav a {
-  color: var(--muted);
+.site-header nav a {
+  color: var(--hero-super);
 }
 
-nav a[aria-current="page"] {
-  color: var(--green);
+.site-header nav a[aria-current="page"] {
+  color: var(--hero-super);
 }
 
-nav a:hover,
+.site-header nav a:hover,
+.site-header .wordmark:hover {
+  color: var(--hero-super);
+}
+
 .text-link:hover {
   color: #a2573d;
 }
@@ -120,8 +130,8 @@ nav a:hover,
   gap: 5vw;
   overflow: hidden;
   padding: 5rem 12vw 6rem;
-  background: var(--hero-bg);
-  color: var(--paper);
+  background: var(--main-background);
+  color: var(--ink);
 }
 
 .hero-copy {
@@ -140,7 +150,7 @@ nav a:hover,
 }
 
 .hero .eyebrow {
-  color: var(--hero-super);
+  color: var(--ink);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -165,25 +175,25 @@ h1 {
 .hero h1 {
   font-size: clamp(2.3rem, 7.5vw, 7.4rem);
   white-space: nowrap;
-  color: var(--hero-text);
+  color: var(--ink);
 }
 
-h1 em {
-  color: #dbcab2;
+main h1 em {
+  color: var(--ink);
   font-weight: 400;
 }
 
 .hero-intro {
   max-width: 27rem;
   margin: 2rem 0 1.65rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-family: var(--serif);
   font-size: clamp(1.15rem, 2vw, 1.45rem);
   line-height: 1.55;
 }
 
 .hero .text-link {
-  color: #f3dfc7;
+  color: var(--ink);
 }
 
 .portrait {
@@ -213,7 +223,7 @@ h1 em {
 .portrait figcaption {
   position: relative;
   margin-top: 0.85rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-size: 0.7rem;
   letter-spacing: 0.08em;
 }
@@ -222,7 +232,7 @@ h1 em {
   position: absolute;
   right: 2rem;
   bottom: 2rem;
-  color: rgb(245 241 232 / 38%);
+  color: var(--muted);
   font-family: var(--serif);
   font-size: 0.8rem;
   font-style: italic;
@@ -290,7 +300,7 @@ h2 {
 
 .work {
   padding-block: 6.5rem;
-  background: var(--paper-deep);
+  background: var(--main-background);
 }
 
 .work-heading {
@@ -424,13 +434,13 @@ h2 {
 
 .page-hero {
   padding: 7rem max(7vw, calc((100vw - 66rem) / 2)) 6rem;
-  background: var(--green);
-  color: var(--paper);
+  background: var(--main-background);
+  color: var(--ink);
 }
 
 .page-hero.book-hero {
-  background: var(--hero-bg);
-  color: var(--paper);
+  background: var(--main-background);
+  color: var(--ink);
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   align-items: flex-start;
@@ -440,13 +450,13 @@ h2 {
 }
 
 .book-hero h1 {
-  color: var(--hero-text);
+  color: var(--ink);
   font-size: clamp(2.5rem, 7vw, 4rem);
   margin-bottom: 1.5rem;
 }
 
 .book-hero .eyebrow {
-  color: var(--hero-super);
+  color: var(--ink);
   display: inline-block;
   margin-bottom: 0.8rem;
   text-transform: none;
@@ -460,7 +470,7 @@ h2 {
 }
 
 .book-award {
-  color: #e0e3dc;
+  color: var(--ink);
   font-family: var(--serif);
   font-size: 1.1rem;
   line-height: 1.6;
@@ -468,11 +478,11 @@ h2 {
 }
 
 .book-award a {
-  color: #f3dfc7;
+  color: var(--ink);
 }
 
 .book-blurbs-intro {
-  color: var(--hero-super);
+  color: var(--ink);
   font-size: 1rem;
   margin-bottom: 1.5rem;
   margin-top: 2rem;
@@ -485,7 +495,7 @@ h2 {
 }
 
 .blurb {
-  color: #e0e3dc;
+  color: var(--ink);
   font-family: var(--serif);
   font-size: 0.95rem;
   line-height: 1.6;
@@ -496,7 +506,7 @@ h2 {
 }
 
 .blurb strong {
-  color: var(--hero-super);
+  color: var(--ink);
   display: block;
   margin-bottom: 0.4rem;
   font-weight: 600;
@@ -537,7 +547,7 @@ h2 {
 .book-cover figcaption {
   position: relative;
   margin-top: 0.9rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   line-height: 1.5;
@@ -572,15 +582,15 @@ h2 {
 .sophies-sketch figcaption {
   position: relative;
   margin-top: 0.75rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-size: 0.7rem;
   letter-spacing: 0.08em;
   line-height: 1.4;
 }
 
 .page-hero.pubs-hero {
-  background: var(--hero-bg);
-  color: var(--paper);
+  background: var(--main-background);
+  color: var(--ink);
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   align-items: flex-start;
@@ -590,13 +600,13 @@ h2 {
 }
 
 .pubs-hero h1 {
-  color: var(--hero-text);
+  color: var(--ink);
   font-size: clamp(2.5rem, 7vw, 4rem);
   margin-bottom: 1.5rem;
 }
 
 .pubs-hero .eyebrow {
-  color: var(--hero-super);
+  color: var(--ink);
   display: inline-block;
   margin-bottom: 0.8rem;
   text-transform: none;
@@ -620,7 +630,7 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-family: var(--serif);
   font-size: 0.95rem;
   line-height: 1.5;
@@ -628,17 +638,17 @@ h2 {
 
 .pub-title {
   flex-basis: 100%;
-  color: #e0e3dc;
+  color: var(--ink);
   font-style: italic;
 }
 
 .pub-venue {
   flex-basis: 100%;
-  color: #d4d8d0;
+  color: var(--ink);
 }
 
 .pub-venue a {
-  color: #f3dfc7;
+  color: var(--ink);
   text-decoration: none;
 }
 
@@ -647,7 +657,7 @@ h2 {
 }
 
 .pub-type {
-  color: var(--hero-super);
+  color: var(--ink);
   font-size: 0.85rem;
   font-style: normal;
 }
@@ -688,7 +698,7 @@ h2 {
 .sophies-photo figcaption {
   position: relative;
   margin-top: 0.9rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   line-height: 1.5;
@@ -722,15 +732,15 @@ h2 {
 .ellens-photo figcaption {
   position: relative;
   margin-top: 0.9rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   line-height: 1.5;
 }
 
 .page-hero.about-hero {
-  background: var(--hero-bg);
-  color: var(--paper);
+  background: var(--main-background);
+  color: var(--ink);
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   align-items: flex-start;
@@ -740,8 +750,8 @@ h2 {
 }
 
 .about-page-hero {
-  background: var(--hero-bg);
-  color: var(--paper);
+  background: var(--main-background);
+  color: var(--ink);
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   align-items: flex-start;
@@ -751,7 +761,7 @@ h2 {
 }
 
 .about-page-hero h1 {
-  color: var(--hero-text);
+  color: var(--ink);
   font-size: 25px;
   margin: 0 0 2rem;
   font-weight: 400;
@@ -791,20 +801,20 @@ h2 {
 .about-page-photo figcaption {
   position: relative;
   margin-top: 0.9rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   line-height: 1.5;
 }
 
 .about-hero h1 {
-  color: var(--hero-text);
+  color: var(--ink);
   font-size: clamp(2.5rem, 7vw, 4rem);
   margin-bottom: 1.5rem;
 }
 
 .about-hero .eyebrow {
-  color: var(--hero-super);
+  color: var(--ink);
   display: inline-block;
   margin-bottom: 0.8rem;
   text-transform: none;
@@ -822,7 +832,7 @@ h2 {
 }
 
 .bio-heading {
-  color: var(--hero-super);
+  color: var(--ink);
   font-family: var(--serif);
   font-size: 0.95rem;
   font-weight: 400;
@@ -832,7 +842,7 @@ h2 {
 }
 
 .bio-text {
-  color: #e0e3dc;
+  color: var(--ink);
   font-family: var(--serif);
   font-size: 0.95rem;
   line-height: 1.65;
@@ -840,7 +850,7 @@ h2 {
 }
 
 .word-count {
-  color: #d4d8d0;
+  color: var(--ink);
   font-size: 0.85rem;
   font-style: italic;
 }
@@ -874,7 +884,7 @@ h2 {
 .vienna-photo figcaption {
   position: relative;
   margin-top: 0.9rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   line-height: 1.5;
@@ -882,7 +892,7 @@ h2 {
 
 .family-photos {
   padding-block: 5rem;
-  background: var(--paper);
+  background: var(--main-background);
 }
 
 .photos-grid {
@@ -925,7 +935,7 @@ h2 {
 }
 
 .page-hero .eyebrow {
-  color: #d7b99b;
+  color: var(--ink);
 }
 
 .page-hero h1 {
@@ -933,13 +943,13 @@ h2 {
 }
 
 .page-hero h1 span {
-  color: #dbcab2;
+  color: var(--ink);
 }
 
 .page-intro {
   max-width: 38rem;
   margin: 1.5rem 0 0;
-  color: #e0e3dc;
+  color: var(--ink);
   font-family: var(--serif);
   font-size: clamp(1.2rem, 2vw, 1.5rem);
 }
@@ -947,8 +957,8 @@ h2 {
 .contact-hero {
   position: relative;
   padding: 5rem 10vw;
-  background: var(--hero-bg);
-  color: var(--paper);
+  background: var(--main-background);
+  color: var(--ink);
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   align-items: flex-start;
@@ -978,7 +988,7 @@ h2 {
   font-size: 25px;
   font-weight: 400;
   margin: 0;
-  color: var(--hero-text);
+  color: var(--ink);
   letter-spacing: -0.02em;
 }
 
@@ -1011,7 +1021,7 @@ h2 {
 .contact-photo figcaption {
   position: relative;
   margin-top: 0.9rem;
-  color: #e0e3dc;
+  color: var(--ink);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   line-height: 1.5;
@@ -1019,8 +1029,8 @@ h2 {
 
 .contact-content {
   padding-block: 5rem 7rem;
-  background: var(--hero-bg);
-  color: var(--paper);
+  background: var(--main-background);
+  color: var(--ink);
   width: 100%;
 }
 
@@ -1048,7 +1058,7 @@ h2 {
   font-weight: 600;
   margin-bottom: 0.5rem;
   font-size: 0.95rem;
-  color: var(--paper);
+  color: var(--ink);
 }
 
 .form-group input,
@@ -1102,13 +1112,13 @@ h2 {
 }
 
 .contact-links a {
-  color: var(--paper);
+  color: var(--ink);
   font-weight: 600;
   text-decoration: none;
 }
 
 .contact-links a:hover {
-  color: #dbcab2;
+  color: var(--green);
   text-decoration: underline;
 }
 
@@ -1125,12 +1135,12 @@ h2 {
   font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  color: var(--paper);
+  color: var(--ink);
   text-decoration: none;
 }
 
 .social-links a:hover {
-  color: #dbcab2;
+  color: var(--green);
   text-decoration: underline;
 }
 
@@ -1277,12 +1287,13 @@ h2 {
 .site-footer {
   flex-wrap: wrap;
   gap: 0.5rem 2rem;
-  border-top: 1px solid var(--line);
+  border-top: none;
+  background: var(--hero-accent);
 }
 
 .site-footer p {
   margin: 0;
-  color: var(--muted);
+  color: var(--hero-super);
   font-size: 0.76rem;
 }
 
